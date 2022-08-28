@@ -1,14 +1,18 @@
-Resumen y objetivo
+## Resumen y objetivo
 
-
-CommandLineParser es una biblioteca destinada facilitar el uso de argumentos de línea de comando utilizados en programas de consola. CommandLineParser te permitirá:
+CommandLineParser es un biblioteca destinada facilitar el uso de argumentos de línea de comando utilizados en programas reduciendo drásticamente la cantidad de código. CommandLineParser permite:
 
 * Detectar y tipificar parámetros, asignándole propiedades como obligatoriedad, tipo de dato y valores por default.
 * Validarlos automáticamente en base a las propiedades asignadas, verificando su tipo de dato, rango (si corresponde) y presencia.
 * Alertar por medio de Exceptions determinadas, las inconsistencias halladas.
-* 
+* Generar automáticamente la pantalla de ayuda listando los comandos aceptados por el programa, para ser invocada con alguno de los comandos estandar de Linux/DOS para el listado de ayuda.
 
-Todo esto sin necesidad de escribir código de lógica de negocio y validación, simplemente describiendo el comportamiento por medio de Attributes.
+Todo esto sin necesidad de escribir código de lógica de negocio ni validación, simplemente describiendo el comportamiento que se espera de cada parámetro por medio de _Attributes_.
+
+## Modo de Funcionamiento
+
+El modo de funcionamiento se basa en la creación de una clase que contenga _properties _donde cada una represente los posibles parámetros que puede recibir un programa y decorarlos con un _attribute _que describa su comportamiento.
+El principio de funcionamiento de esta biblioteca es el uso de técnicas de _Reflection_, por medio de las cuales el motor de validación y parsing accede a el tipo de la _property_ y a los attributos que describen su comportamiento.
 
 
 Snowplow is a developer-first engine for collecting behavioral data. In short, it allows you to:
