@@ -17,7 +17,7 @@ namespace Ejemplo_NF_4_8
                 Console.WriteLine(ListProperties(parameters));
                 Console.WriteLine("Fin OK!!");
             }
-            catch (CommandParserException ex)
+            catch (CommandParserBaseException ex)
             {
                 Console.WriteLine($"ERROR al interpretar la linea de comando: {ex.Message}");
             }
