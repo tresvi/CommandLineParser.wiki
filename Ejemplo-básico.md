@@ -51,9 +51,9 @@ namespace Ejemplo_1
 ```
 Cualquiera de las siguientes invocaciones es válida para invocar al programa por línea de comando:
 ```
-\>Ejemplo_1.exe --archivo-entrada "C:\Temp\archivo1.txt --tamano 120 --notificar
-\>Ejemplo_1.exe -a "C:\Temp\archivo1.txt -t 120 --notificar
-\>Ejemplo_1.exe -n  --tamano 120 -a "C:\Temp\archivo1.txt
+\>Ejemplo_1.exe --archivo-entrada "C:\Temp\archivo1.txt" --tamano 120 --notificar
+\>Ejemplo_1.exe -a "C:\Temp\archivo1.txt" -t 120 --notificar
+\>Ejemplo_1.exe -n  --tamano 120 -a "C:\Temp\archivo1.txt"
 etc...
 ```
 En la primera forma, se mencionan los parámetros por su nombre largo. En la segunda se utiliza el nombre corto en las options. En la tercera, se altera también el orden del llamado. Como se observa, la invocación se puede hacer de muchas maneras, siempre y cuando se respete el tipos de las properties asociados a los parámetros, su obligatoriedad y el nombre asginado (el corto o el largo) en la clase Parameters.
@@ -69,7 +69,7 @@ Fin OK!!
 
 Si por el contrario, la invocación es incorrecta, el programa mostrará una descripción del problema encontrado, por ejemplo:
 ```
-\>-n  -tamano 120 -a "C:\Temp\archivo1.txt
+\>-n  -tamano 120 -a "C:\Temp\archivo1.txt"
 ```
 En donde se utilizó el nombre largo del parámetro "tamano" pero solo se le incluyó guion simple adelante (los nombres largos son antecedidos por doble guión). En este caso, el programa devolverá:
 ```
@@ -78,7 +78,7 @@ ERROR: Parámetro desconocido: "-tamano"
 
 Si en cambio no se respeta el tipo de dato confirado en la property correspondiente de una option:
 ```
-\>-n  --tamano hola -a "C:\Temp\archivo1.txt
+\>-n  --tamano hola -a "C:\Temp\archivo1.txt"
 ```
 Se obtendrá la siguiente salida de error:
 ```
