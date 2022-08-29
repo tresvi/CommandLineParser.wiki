@@ -64,3 +64,32 @@ Tamano: 120
 Notificar: True
 Fin OK!!
 ```
+
+## Ejemplo de invocaciones erróneas
+
+Si por el contrario, la invocación es incorrecta, el programa mostrará una descripción del problema encontrado, por ejemplo:
+```
+\>-n  -tamano 120 -a "C:\Temp\archivo1.txt
+```
+En donde se utilizó el nombre largo del parámetro "tamano" pero solo se le incluyó guion simple adelante (los nombres largos son antecedidos por doble guión). En este caso, el programa devolverá:
+```
+ERROR: Parámetro desconocido: "-tamano"
+```
+
+Si en cambio no se respeta el tipo de dato confirado en la property correspondiente de una option:
+```
+\>-n  --tamano hola -a "C:\Temp\archivo1.txt
+```
+Se obtendrá la siguiente salida de error:
+```
+ERROR: El parametro "--tamano" no acepta el valor "hola" como valor entero válido. Verifique que el valor sea numérico y esté dentro del rango correspondiente
+```
+
+Otro error común es olvidar un parámetro obligatorio, en este caso podria ser:
+```
+\>-n  --tamano 120 
+```
+La salida de error será:
+```
+ERROR: No se encontró definición para el parámetro requerido: "--archivo-entrada / -a"
+```
