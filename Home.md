@@ -105,7 +105,7 @@ En construcción
 
 
 
-[About this umbrella repository](https://github.com/snowplow/snowplow#about-this-repository)
+[Sobre este repositorio]()
 ***
 
 
