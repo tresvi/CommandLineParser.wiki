@@ -20,8 +20,6 @@ Todo esto sin necesidad de escribir código de lógica de negocio ni validación
 * [Descripción de uso y funcionamiento](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#modo-de-uso-y-funcionamiento)
 * [Terminología](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#terminolog%C3%ADa)
 * [Próximas funcionalidades](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#pr%C3%B3ximas-funcionalidades)
-* [Ejemplo básico](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#Ejemplo básico)
-* [Ejemplos avanzados](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#Ejemplo avanzados)
 
 
 ***
@@ -88,24 +86,21 @@ o bien
 \>delete.exe
 ```
 
-_Verbs_:
-
-```mermaid
-sequenceDiagram
-    participant Alice
-    participant Bob
-    Alice->>John: Hello John, how are you?
-    loop Healthcheck
-        John->>John: Fight against hypochondria
-    end
-    Note right of John: Rational thoughts <br/>prevail!
-    John-->>Alice: Great!
-    John->>Bob: How about you?
-    Bob-->>John: Jolly good!
+_Verbs_: Son indicadores de como se comportará el programa y se asocian a como o en que modo se comportará el programa. Cada verbo tiene una clase asociada (no una property como las Options y los Flags) y dentro de ella, puede tener properties asociadas a mas Options y Flags. Ejemplo:
 ```
+\>git commit -m "Esto es un commit"
+```
+o bien
+```
+\>git add -A
+```
+En los anteriores ejemplos, tenemos los verbos _commit_ y _add_. El primero tiene asociada la Option "-m" y el segundo el  el flag "-A"
+
+Nota: Todos los terminos mencionados son **case sensitive**.
+
 
 ## Próximas funcionalidades
-XXXXXXXXXXXX
+En construcción
 
 
 
