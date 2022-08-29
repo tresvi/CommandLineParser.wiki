@@ -34,19 +34,19 @@ Los "modos de funcionamiento específicos" mencionados anteriormente, son llamad
 Un ejemplo conocido de utilización de verbos es el del comando "git". Si bien el comando invoca al mismo programa, el juego de comandos validos para cada acción o verbo (commit, clone branch, checkout, etc...) varía ampliamente, por ejemplo:
 * **git commit -m "Esto es un commit"**  Realiza un commit, y necesita una descripcion corta obligatoria
 * **git branch**   Lista las ramas del repositorio pero no necesita argumento
-* **git branch -d <nombre-de-la-rama>**  Borra un rama por lo que el ahora de la rama es obligatorio
+* **git branch -d nombre-de-la-rama**  Borra un rama, por lo que el ahora el nombre de la rama es obligatorio
 
 Como se puede ver, la aparición de verbos cambia totalmente el contexto de operación del programa volviendo en algunos casos indispensables a algunos parámetros que en otros modos no tienen utilidad o incluso no deberían estar presentes. Este cambio de modo de operación puede disparar la complejidad de detección y validación de parámetros forzando la aparición de grandes cantidades de código dedicado a esta tarea, y creando una lógica compleja de validaciones condicionales, todo esto ensuciando la lógica de negocio principal del programa. Dichas condiciones mencionadas, son muy propicias para la aparición bugs, lo cual también dispara el tiempo y la cantidad de pruebas a realizar sobre el programa.
 
 #### Convención de uso y de nombres de parámetros
-En caso de que cada programa implemente su propio manejo customizado de linea de comando, cada programador optará por alguno de las múltiples estilos estándar o inventados para el pasaje de parámetros, como ser posicional, nominal, nominal separado por un espacio, nominal separado un "=", nominal separado por un ":", y un largo etc. de posibilidades.
-Al utilizar CommandLineParser, la interfase de la misma reduce el abanico de posibilidades, acercándonos a una de las convenciones de linux mas usadas y la adoptada por todas las herramientas de .NET Core. De esta manera se evitan dudas y errores en su invocación.
+En caso de que cada programa implemente su propio manejo customizado de línea de comando, cada programador optará por alguno de las múltiples estilos estándar o inventados para el pasaje de parámetros, como ser posicional, nominal, nominal separado por un espacio, nominal separado un "=", nominal separado por un ":", y un largo etc. de posibilidades.
+Al utilizar CommandLineParser, la interfase de la misma reduce el abanico de posibilidades, acercándonos a una de las convenciones de Linux mas usadas y la adoptada por todas las herramientas de .NET Core. De esta manera se evitan dudas y errores en su invocación.
 
-### Descripción detallada ante un fallo
+#### Descripción detallada ante un fallo
 En caso de que el usuario haya realizado una invocación con parámetros incorrectos al programa que utiliza la presente biblioteca, la excepción devuelta se lanzará tipificada de acuerdo a su naturaleza y con un mensaje claro y descriptivo sobre el problema encontrado a fin de que el usuario lo pueda corregir fácilmente.
 
 #### Generación automática de pantalla de ayuda
-Al utilizar esta biblioteca, la información para la generación de la pantalla de ayuda es recopilada automáticamente usando la información de la clase, por lo cual al invocar al programa en cuestión con alguno de los parámetros mas comunes para solicitar ayuda, se desplegará automaticamente la ayuda sin necesidad de programarla:
+Al utilizar esta biblioteca, la información para la generación de la pantalla de ayuda es recopilada automáticamente usando la información de la clase, por lo cual al invocar al programa en cuestión con alguno de los parámetros mas comunes para solicitar ayuda, se desplegará automáticamente la ayuda sin necesidad de programarla:
 * miPrograma.exe -h
 * miPRograma.exe --help
 * miPrograma.exe /?
