@@ -17,10 +17,6 @@ namespace Ejemplo_NF_4_8
                 Console.WriteLine(ListProperties(parameters));
                 Console.WriteLine("Fin OK!!");
             }
-            catch (RequiredParameterNotFoundException ex)
-            {
-                Console.WriteLine($"ERROR: {ex.Message}");
-            }
             catch (CommandParserException ex)
             {
                 Console.WriteLine($"ERROR al interpretar la linea de comando: {ex.Message}");
@@ -63,11 +59,9 @@ namespace Ejemplo_NF_4_8
         [Option("inputfile", 'i', true, HelpText = "Archivo de entrada a ser procesado.")]
         public string InputFile { get; set; }
 
-
         [DirectoryExists]
         [Option("outputfile", 'o', true, HelpText = "Archivo de salida resultante del procesamiento.")]
         public string OutputFile { get; set; }
-
 
         [DateTimeFormatter("yyyyMMdd")]
         [Option("fechaproceso", 'f', true, HelpText = "Fecha en la cual se realiza el procesamiento.")]
