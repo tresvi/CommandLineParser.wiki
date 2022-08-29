@@ -1,4 +1,3 @@
-# Ejemplo básico
 En el siguiente ejemplo se muestra el manejo de 3 parámetros de entrada de CLI, de un hipotético programa de consola que crea un archivo:
 * **archivo-entrada**  Que representa el path de un archivo de entrada. Tipo **Option **Obligatorio
 * **tamano** Que representa el tamaño del archivo a crear. Tipo **Option **Obligatorio
