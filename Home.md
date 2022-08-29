@@ -69,19 +69,43 @@ Esencialmente el modo de uso se basa en la creación de una clase conteniendo _p
 El principio de funcionamiento de esta biblioteca es el uso de técnicas de _Reflection_, por medio de las cuales el motor de validación y parsing accede a el tipo de la _property_ y a los atributos a fin de saber que características validar e inyectar en la instancia de salida.
 
 ## Terminología
-CCC
+_Options_: Se denominan así a lo que normalmente se conoce como parámetro. Puede ser obligatorio o no. Se deben especificar su nombre largo y su nombre corto (de solo una letra). Al usarlo en la linea de comando el nombre largo debe ir antecedido por un doble guión medio, el corto, por un guion medio simple. Ejemplo:
+```
+\>myPrograma.exe --inputfile "C:\Temp\input.txt"
+```
+o bien
+```
+\>myPrograma.exe -i "C:\Temp\input.txt"
+```
+
+_Flags_: Son parámetros que no llevan valor, ni son obligatortios. El flag es simplemente un parámetro que cuando se incluye en la línea de comando, su property asociada se setea en _true_, cuando no aparece, se setea en _false_. Por esta razón siempre se los debe asociar con variables boolean. Ejemplo:
+
+```
+\>delete.exe recursive
+```
+o bien
+```
+\>delete.exe
+```
+
+_Verbs_:
+
+```mermaid
+sequenceDiagram
+    participant Alice
+    participant Bob
+    Alice->>John: Hello John, how are you?
+    loop Healthcheck
+        John->>John: Fight against hypochondria
+    end
+    Note right of John: Rational thoughts <br/>prevail!
+    John-->>Alice: Great!
+    John->>Bob: How about you?
+    Bob-->>John: Jolly good!
+```
 
 ## Próximas funcionalidades
 XXXXXXXXXXXX
-
-
-## Ejemplo básico
-   ```csharp
-   for (int i = 0 ; i < 10; i++)
-   {
-     // Code to execute.
-   }
-
 
 
 
