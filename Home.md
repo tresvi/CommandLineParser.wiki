@@ -1,10 +1,10 @@
 ## Introducción
 
-CommandLineParser es un biblioteca destinada facilitar el uso de argumentos de línea de comando utilizados en programas reduciendo drásticamente la cantidad de código. CommandLineParser permite:
+CommandLineParser es un biblioteca destinada a facilitar el uso de argumentos de línea de comando, reduciendo drásticamente la cantidad de código. CommandLineParser permite:
 
 * Detectar y tipificar parámetros, asignándole propiedades como obligatoriedad, tipo de dato y valores por default.
 * Validarlos automáticamente en base a las propiedades asignadas, verificando su tipo de dato, formato y rango (si corresponde) y presencia.
-* Alertar por medio de Exceptions determinadas, las inconsistencias halladas.
+* Alertar por medio de Exceptions especificas, las inconsistencias halladas.
 * Promover a que las aplicaciones usen una única convención estandarizada de nombres y significados de parametrización alineadas con el estilo estándar de las aplicaciones de Linux (estilo mas difundido entre Linux y DOS. Ver The Art of UNIX Programming)
 * Generar automáticamente la pantalla de ayuda listando los comandos aceptados por el programa, para ser invocada con alguno de los comandos estándar de Linux/DOS para el listado de ayuda.
 
