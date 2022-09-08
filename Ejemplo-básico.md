@@ -1,7 +1,7 @@
 En el siguiente ejemplo se muestra el manejo de 3 parámetros de entrada de CLI, de un hipotético programa de consola que crea un archivo:
 * **archivo-entrada**  Que representa el path de un archivo de entrada. Tipo **Option** Obligatorio
 * **tamano** Que representa el tamaño del archivo a crear. Tipo **Option** Obligatorio
-* **notificar** Que representa un **Flag **que indica si se debe notificar cuando el archivo se crea. Al ser un **Flag** es opcional por naturaleza, ya que si se incluye en la línea de parámetro su property relacionada (siempre boolean) se colocará en valor true.
+* **notificar** Que representa un **Flag**que indica si se debe notificar cuando el archivo se crea. Al ser un **Flag** es opcional por naturaleza, ya que si se incluye en la línea de parámetro su property relacionada (siempre boolean) se colocará en valor true.
 
 
 ```csharp
