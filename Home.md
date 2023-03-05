@@ -56,7 +56,7 @@ La misma listará toda la lista de verbos detallando la descripción, el tipo y 
 ## Compatibilidad
 Al estar desarrollada bajo el standard [.NET Standard 2.0](https://docs.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0), la misma es compatible con los siguientes Runtimes
 
-| Implementación | Segundo encabezado |
+| Implementación | Version del Framework |
 | ------------- | ------------- |
 | .NET Framework  | 4.6.1, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8  |
 | .NET y .NET Core  | 2.0, 2.1, 2.2, 3.0, 3.1, 5.0, 6.0 y posteriores  |
