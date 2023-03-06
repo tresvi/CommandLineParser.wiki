@@ -15,11 +15,11 @@ Todo esto sin necesidad de escribir código de lógica de negocio ni validación
 
 
 ### Tabla de contenido
-* [¿Por que usar CommandLineParser?](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#tabla-de-contenido)
-* [Compatibilidad](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#compatibilidad)
-* [Descripción de uso y funcionamiento](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#modo-de-uso-y-funcionamiento)
-* [Terminología](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#terminolog%C3%ADa)
-* [Próximas funcionalidades](https://github.com/tresvi/CommandLineParser/wiki/Home/_edit#pr%C3%B3ximas-funcionalidades)
+* [¿Por que usar CommandLineParser?](https://github.com/tresvi/CommandLineParser/wiki/Home/tabla-de-contenido)
+* [Compatibilidad](https://github.com/tresvi/CommandLineParser/wiki/Home/compatibilidad)
+* [Descripción de uso y funcionamiento](https://github.com/tresvi/CommandLineParser/wiki/Home/modo-de-uso-y-funcionamiento)
+* [Terminología](https://github.com/tresvi/CommandLineParser/wiki/Home/terminolog%C3%ADa)
+* [Próximas funcionalidades](https://github.com/tresvi/CommandLineParser/wiki/Home/pr%C3%B3ximas-funcionalidades)
 * [Ejemplo básico](https://github.com/tresvi/CommandLineParser/wiki/Ejemplo-b%C3%A1sico)
 
 
