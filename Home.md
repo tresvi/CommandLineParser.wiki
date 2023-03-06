@@ -15,7 +15,7 @@ Todo esto sin necesidad de escribir código de lógica de negocio ni validación
 
 
 ### Tabla de contenido
-* [¿Por que usar CommandLineParser?](https://github.com/tresvi/CommandLineParser/wiki/Home/wiki#tabla-de-contenido)
+* [¿Por que usar CommandLineParser?](https://github.com/tresvi/CommandLineParser/wiki#por-qu%C3%A9-usar-commandlineparser)
 * [Compatibilidad](https://github.com/tresvi/CommandLineParser/wiki/Home/wiki#compatibilidad)
 * [Descripción de uso y funcionamiento](https://github.com/tresvi/CommandLineParser/wiki/Home/wiki#modo-de-uso-y-funcionamiento)
 * [Terminología](https://github.com/tresvi/CommandLineParser/wiki/Home/wiki#terminolog%C3%ADa)
