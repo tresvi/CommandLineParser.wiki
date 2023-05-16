@@ -30,9 +30,9 @@ namespace Ejemplo_1
     internal class Program
     {
         //Se puede invocar como:
-        //  \>Ejemplo_1.exe --archivo-salida "C:\Temp\archivo1.txt --tamano 120 --notificar
+        //  \>Ejemplo_1.exe --archivo-salida "C:\Temp\archivo1.txt" --tamano 120 --notificar
         // o bien reemplazar el nombre largo de los parametros por los cortos
-        //  \>Ejemplo_1.exe -a "C:\Temp\archivo1.txt -t 120 --notificar
+        //  \>Ejemplo_1.exe -a "C:\Temp\archivo1.txt" -t 120 --notificar
         static void Main(string[] args)
         {
             try
