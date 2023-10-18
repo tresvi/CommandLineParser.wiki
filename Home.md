@@ -20,7 +20,7 @@ Todo esto sin necesidad de escribir código de lógica de negocio ni validación
 * [Compatibilidad](https://github.com/tresvi/CommandLineParser/wiki#compatibilidad)
 * [Terminología](https://github.com/tresvi/CommandLineParser/wiki#terminolog%C3%ADa)
 * [Próximas funcionalidades](https://github.com/tresvi/CommandLineParser/wiki#pr%C3%B3ximas-funcionalidades)
-* [Ejemplo básico](https://github.com/tresvi/CommandLineParser/wiki/wiki#Ejemplo-b%C3%A1sico)
+* [Ejemplo básico](https://github.com/tresvi/CommandLineParser/wiki/Ejemplo-b%C3%A1sico)
 
 
 ***
